@@ -27,4 +27,4 @@ A voice-first English language tutor with a realistic interactive avatar, guided
 
 ## Status
 
-Project initialized. Live voice and avatar integrations are not implemented or connected yet. Repository currently public; do not commit secrets, student recordings or private learner information.
+A local-only voice prototype is available in [prototype](prototype). It has a server-side GPT-Live WebRTC connection, two teaching prompts, live-caption handling and an audio-reactive generated portrait. Real voice access still requires a project API key and a live session test; true facial lip-sync is not yet implemented. Repository currently public; do not commit secrets, student recordings or private learner information.
